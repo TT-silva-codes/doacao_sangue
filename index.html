@@ -1,0 +1,98 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+    <title>Doação de Sangue</title>
+</head>
+
+<body>
+    <header>
+        <h1 class="titulo">FORMULÁRIO PARA DOAÇÃO DE SANGUE</h1>
+    </header>
+
+    <main>
+        <form action="" id="formulario">
+
+            <label for="nome">Nome:</label>
+            <br>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome">
+            <div class="erro"></div>
+            <br>
+
+            <label for="sobrenome">Sobrenome:</label>
+            <br>
+            <input type="text" id="sobrenome" name="sobrenome" placeholder="Seu sobrenome">
+            <div class="erro"></div>
+            <br>
+
+            <label for="email">E-mail:</label>
+            <br>
+            <input type="text" id="email" name="email" placeholder="Exemplo@gmail.com">
+            <div class="erro"></div>
+            <br>
+
+            <label for="idade">Idade:</label>
+            <br>
+            <input type="number" id="idade" name="idade" placeholder="0" min="0">
+            <div class="erro"></div>
+            <br>
+
+            <label for="peso">Peso:</label>
+            <br>
+            <input type="number" id="peso" name="peso" placeholder="0" min="0">
+            <div class="erro"></div>
+            <br>
+
+            <label for="sangue">Tipo sanguíneo:</label>
+            <br>
+            <select name="sangue" id="sangue">
+                <option value="">Selecione</option>
+                <option value="A+">A+</option>
+                <option value="A-">A-</option>
+                <option value="B+">B+</option>
+                <option value="B-">B-</option>
+                <option value="AB+">AB+</option>
+                <option value="AB-">AB-</option>
+                <option value="O+">O+</option>
+                <option value="O-">O-</option>
+            </select>
+            <div class="erro"></div>
+            <br>
+
+            <label for="telefone">Telefone:</label>
+            <br>
+            <input type="text" id="telefone" name="telefone" placeholder="(47) 90000-0000">
+            <div class="erro"></div>
+            <br>
+
+            <label for="estado">Estado:</label>
+            <br>
+            <input type="text" id="estado" name="estado" placeholder="Seu estado">
+            <div class="erro"></div>
+            <br>
+
+            <label for="cidade">Cidade:</label>
+            <br>
+            <input type="text" id="cidade" name="cidade" placeholder="Sua cidade">
+            <br>
+            <div class="erro"></div>
+            <br>
+
+            <button class="enviar" type="submit">Enviar formulário</button>
+
+        </form>
+
+        <section>
+            <h1 class="titulo">DOADORES CADASTRADOS</h1>
+            <div class="resultado" id="resultado"></div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
